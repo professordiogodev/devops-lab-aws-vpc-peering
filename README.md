@@ -6,6 +6,9 @@
 | **Cost** | a few cents (two small servers for an hour) |
 | **You need** | An AWS administrator user (the IAM lab), the AWS CLI v2 configured for it, Python 3 and a terminal |
 
+> [!TIP]
+> **Read this the day before:** [`before.pdf`](before.pdf) is one page with the problem, the steps, the key ideas and the traps of this lab. It takes five minutes.
+
 ## How this lab works
 
 1. **Fork** this repository to your own GitHub account (button at the top right).
@@ -28,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=ba7d1479" width="300" alt="Two networks connected by a peering link and routes on both sides"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=652f58ba" width="300" alt="Two networks connected by a peering link and routes on both sides"></p>
 
 The analytics team needs their server to call the staging service by Monday, privately, never over the internet. Peering looks easy, but it fails silently when one piece is missing. You build it halfway, watch it fail, then finish it.
 
